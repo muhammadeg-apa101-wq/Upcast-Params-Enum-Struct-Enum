@@ -1,0 +1,14 @@
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\bin\Debug\net8.0\ClassTaskStructEnumParam.exe
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\bin\Debug\net8.0\ClassTaskStructEnumParam.deps.json
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\bin\Debug\net8.0\ClassTaskStructEnumParam.runtimeconfig.json
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\bin\Debug\net8.0\ClassTaskStructEnumParam.dll
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\bin\Debug\net8.0\ClassTaskStructEnumParam.pdb
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.AssemblyInfoInputs.cache
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.AssemblyInfo.cs
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.csproj.CoreCompileInputs.cache
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.dll
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\refint\ClassTaskStructEnumParam.dll
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.pdb
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ClassTaskStructEnumParam.genruntimeconfig.cache
+C:\Users\baloglan\Desktop\C# task\ClassTaskStructEnumParam\ClassTaskStructEnumParam\obj\Debug\net8.0\ref\ClassTaskStructEnumParam.dll
